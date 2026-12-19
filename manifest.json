@@ -2,7 +2,8 @@
  "name": "ClassManage - إدارة الدروس والحضور",
  "short_name": "ClassManage",
  "description": "إدارة الدروس والحضور والحسابات",
- "start_url": "./index.html",
+ "id": "./",
+ "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
@@ -29,6 +30,5 @@
    "type": "image/png",
    "purpose": "maskable"
   }
- ],
- "id": "./"
+ ]
 }
