@@ -1,0 +1,26 @@
+{
+  "name": "ClassManage – إدارة الدروس والحضور",
+  "short_name": "ClassManage",
+  "description": "نظام عربي لإدارة المدرسين والسناتر: طلاب، حضور، حسابات، درجات، ومتابعة ولي الأمر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12061f",
+  "theme_color": "#12061f",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "تسجيل الحضور", "url": "./", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "بوابة ولي الأمر", "url": "./#parent", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ],
+  "screenshots": [
+    {"src": "screenshots/home.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "الرئيسية"},
+    {"src": "screenshots/attendance.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "الحضور والغياب"}
+  ]
+}
